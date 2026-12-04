@@ -75,7 +75,7 @@ if (-not (($env:Path -split ';') -contains $Bin)) { $env:Path = "$Bin;$env:Path"
 
 # ── 설치가 이미 끝난 사람: 내 폴더에서 바로 켠다 ─────────────────
 $cfg = Join-Path $UserDir 'config.json'
-# 칸 이름만 보면 안 된다 — 깔다 만 사람은 칸은 있고 값이 비었다(2026-11-22 방태준 컴에서 멈춤)
+# 칸 이름만 보면 안 된다 — 깔다 만 사람은 칸은 있고 값이 비었다(2026-11-22 사명자 컴에서 멈춤)
 $done = $false
 if (Test-Path $cfg) {
   try { $c = Get-Content $cfg -Raw -Encoding UTF8 | ConvertFrom-Json
